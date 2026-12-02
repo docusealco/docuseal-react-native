@@ -1,10 +1,10 @@
 {
   "name": "docuseal-react-native",
   "version": "1.0.0",
-  "description": "React Native example app with the embedded DocuSeal document signing form",
+  "description": "DocuSeal React Native example app to integrate documents signing process into mobile apps.",
   "author": "DocuSeal <support@docuseal.com>",
   "license": "MIT",
-  "homepage": "https://www.docuseal.com/docs",
+  "homepage": "https://www.docuseal.com/docs/embedded",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/docusealco/docuseal-react-native.git"
